@@ -1,5 +1,7 @@
 # SaiDaReta
 
+![SaiDaReta: bolsa jeans usada nas costas](public/capa-saidareta.jpg)
+
 Site que apresenta as peças e o processo de Caio Xavier.
 As fotos mostram a peça, o ateliê e a roupa em uso na rua.
 
